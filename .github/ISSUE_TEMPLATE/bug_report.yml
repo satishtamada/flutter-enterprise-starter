@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible defect in the starter or its documentation.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, tokens, personal information, or production data. Report security issues privately using SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Include the commit SHA or release tag.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Flutter, Dart, and platform versions
+      placeholder: Flutter / Dart / Android or iOS version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Provide a concise description and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant sanitized logs or screenshots
+      description: Remove secrets, tokens, account identifiers, and personal data.
+    validations:
+      required: false

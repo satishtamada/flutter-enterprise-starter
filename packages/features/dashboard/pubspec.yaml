@@ -1,0 +1,22 @@
+name: feature_dashboard
+description: Dashboard feature boundary and navigation shell.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_design_system: ^0.1.0
+  core_localization: ^0.1.0
+  core_database: ^0.1.0
+  core_network: ^0.1.0
+  flutter_riverpod: ^3.3.2
+
+dev_dependencies:
+  drift: ^2.34.0
+  flutter_test:
+    sdk: flutter

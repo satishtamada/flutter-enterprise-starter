@@ -1,0 +1,17 @@
+name: core_design_system
+description: Public reusable UI components for feature packages.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_theme: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

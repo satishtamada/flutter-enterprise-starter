@@ -1,0 +1,17 @@
+name: feature_authentication
+description: Authentication feature boundary and presentation entry points.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_design_system: ^0.1.0
+  core_localization: ^0.1.0
+  core_network: ^0.1.0
+  core_security: ^0.1.0
+  flutter_riverpod: ^3.3.2

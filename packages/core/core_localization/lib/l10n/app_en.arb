@@ -1,0 +1,76 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Enterprise Starter",
+  "exitAppTitle": "Exit app?",
+  "exitAppMessage": "Are you sure you want to exit the app?",
+  "exitAppCancel": "Cancel",
+  "exitAppConfirm": "Exit",
+  "dashboardNavigation": "Dashboard",
+  "profileNavigation": "Profile",
+  "settingsNavigation": "Settings",
+  "productsTitle": "Products",
+  "refreshProducts": "Refresh products",
+  "productsLoadError": "Could not load products. Check your connection and try again.",
+  "retry": "Retry",
+  "cachedProductsNotice": "Showing saved products. This list may be out of date.",
+  "noProductsAvailable": "No products available.",
+  "productPrice": "Price: ${price}",
+  "@productPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "signInTitle": "Sign in",
+  "welcomeBack": "Welcome back",
+  "demoAccount": "Demo account: emilys / emilyspass",
+  "username": "Username",
+  "password": "Password",
+  "enterUsername": "Enter your username.",
+  "enterPassword": "Enter your password.",
+  "signInFailed": "Sign in failed. Please try again.",
+  "signInAction": "Sign in",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "profileTitle": "Profile",
+  "gender": "Gender: {gender}",
+  "@gender": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "signOut": "Sign out",
+  "signInToViewProfile": "Sign in to view your profile.",
+  "settingsTitle": "Settings",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "retryLoadingTheme": "Retry loading theme",
+  "saveThemeError": "Could not save the theme preference. Try again.",
+  "language": "Language",
+  "languageEnglish": "English",
+  "languageHindi": "हिन्दी",
+  "appPermissions": "App permissions",
+  "permissionDisclosure": "Grant access only when you want to use features that need it.",
+  "permissionCamera": "Camera",
+  "permissionCameraDescription": "Allow camera access only for camera features.",
+  "permissionLocation": "Location",
+  "permissionLocationDescription": "Allow location access only for location features.",
+  "permissionNotifications": "Notifications",
+  "permissionNotificationsDescription": "Allow notifications for app alerts and updates.",
+  "permissionAllowed": "Allowed",
+  "permissionNotAllowed": "Not allowed",
+  "permissionBlocked": "Blocked",
+  "permissionRestricted": "Restricted",
+  "permissionLimited": "Limited access",
+  "permissionProvisional": "Quiet notifications",
+  "allowPermission": "Allow",
+  "openSystemSettings": "Settings",
+  "permissionCheckError": "Could not check app permissions.",
+  "openSettingsError": "Could not open system app settings."
+}

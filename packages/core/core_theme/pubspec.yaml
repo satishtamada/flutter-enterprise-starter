@@ -1,0 +1,12 @@
+name: core_theme
+description: Shared semantic theme tokens and Material 3 themes.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter

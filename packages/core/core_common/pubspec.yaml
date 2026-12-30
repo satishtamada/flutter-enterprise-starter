@@ -1,0 +1,8 @@
+name: core_common
+description: Minimal pure-Dart primitives shared across modules.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5

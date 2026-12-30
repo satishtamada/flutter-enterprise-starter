@@ -1,0 +1,12 @@
+name: core_security
+description: Secure credential and device-authentication boundaries.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  core_common: ^0.1.0
+  flutter_secure_storage: ^10.0.0

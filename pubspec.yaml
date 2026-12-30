@@ -1,0 +1,63 @@
+name: flutter_enterprise_starter
+description: A scalable Flutter enterprise multi-module starter.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+workspace:
+  - packages/core/core_analytics
+  - packages/core/core_common
+  - packages/core/core_database
+  - packages/core/core_design_system
+  - packages/core/core_localization
+  - packages/core/core_network
+  - packages/core/core_security
+  - packages/core/core_storage
+  - packages/core/core_theme
+  - packages/core/core_utils
+  - packages/features/authentication
+  - packages/features/dashboard
+  - packages/features/profile
+  - packages/features/settings
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_design_system: ^0.1.0
+  core_theme: ^0.1.0
+  core_utils: ^0.1.0
+  core_localization: ^0.1.0
+  feature_authentication: ^0.1.0
+  feature_dashboard: ^0.1.0
+  feature_profile: ^0.1.0
+  feature_settings: ^0.1.0
+  flutter_riverpod: ^3.3.2
+  go_router: ^17.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  melos: ^8.11.1
+  shared_preferences: ^2.5.6
+
+flutter:
+  uses-material-design: true
+
+melos:
+  useRootAsPackage: true
+  scripts:
+    analyze:
+      exec: dart analyze --fatal-infos .
+      description: Analyze every workspace package.
+    test:
+      exec: flutter test
+      description: Run Flutter tests in every workspace package.
+      packageFilters:
+        dirExists:
+          - test
+    format:
+      exec: dart format --output=none --set-exit-if-changed .
+      description: Check Dart formatting in every workspace package.
